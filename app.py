@@ -251,6 +251,8 @@ def get_teacher_stats():
 
         # Get today's attendance percentage
         from datetime import date
+import utils.transport
+import utils.session
         today = date.today().strftime('%Y-%m-%d')
 
         cursor.execute("""
